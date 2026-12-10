@@ -36,6 +36,7 @@ function REQUEST_TALK( Requests )
     -- {{{
     -- OnBoot
     if Requests[ "ID" ] == "OnBoot" then
+        MARKER="マーカーで表示する内容。"
         -- OSチェックイベントを飛ばす。
         return "\\s[0]ハローワールド!"
     end
