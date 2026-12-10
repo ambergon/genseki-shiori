@@ -43,7 +43,7 @@ function REQUEST_TALK( Requests )
     -- {{{
     -- OnClose
     if Requests[ "ID" ] == "OnClose" then
-        return "ぐっばい!"
+        return "ぐっばい!\\-"
     end
     -- }}}
     -- -- {{{
@@ -55,7 +55,7 @@ function REQUEST_TALK( Requests )
     -- {{{
     -- OnSurfaceRestore
     if Requests[ "ID" ] == "OnSurfaceRestore" then
-        return "\\1\\b[-1]\\0\\b[-1]\\s[0]"
+        return "\\0\\b[-1]\\s[0]"
     end
     -- }}}
 
