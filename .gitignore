@@ -2,11 +2,8 @@
 
 
 
-/profile
-/var
 SAVEDATA.txt
-/shell/master/profile
-/ghost/master/profile
-./stone.dll
 
+profile/
+var/
 
