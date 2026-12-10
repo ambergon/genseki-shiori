@@ -1,0 +1,5 @@
+charset,UTF-8
+name,GaGa
+type,ghost
+directory,GaGa
+

@@ -45,11 +45,11 @@ function INIT( dir )
                 -- 数値に変換可能なら数値化
                 local num = tonumber(value)
                 if num ~= nil then
-                    -- _G[key] = num
-                    print( key , num )
+                    _G[key] = num
+                    -- print( key , num )
                 else
-                    print( key , value)
-                    -- _G[key] = value
+                    -- print( key , value)
+                    _G[key] = value
                 end
             end
         end

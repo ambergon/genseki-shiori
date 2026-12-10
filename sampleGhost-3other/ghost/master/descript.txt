@@ -1,0 +1,55 @@
+type,ghost
+shiori,stone.dll
+
+
+craftman,ambergon
+craftmanw,あんばーごん
+craftmanurl,
+homeurl,
+
+
+title,genseki-test3
+name,genseki-test3
+
+sakura.name,ミスティー
+kero.name,ルビー
+char2.name,エメラ
+char3.name,ゴーストフォルダヨン
+
+// char2.seriko.defaultsurface,-1
+// char3.seriko.defaultsurface,90000
+
+
+charset,UTF-8
+shiori.forceencoding,UTF-8
+
+readme,ReadMe.md
+readme.charset,UTF-8
+// seriko.alignmenttodesktop,bottom
+
+
+// sakura.defaultleft,1470
+// kero.defaultleft,1380
+// char2.defaultleft,1600
+// char3.defaultleft,1850
+
+
+// kero.balloon.offsetx,90
+// kero.balloon.offsety,200
+// char2.balloon.offsetx,-130
+// char2.balloon.offsety,-200
+// 
+// char3.balloon.offsetx,20
+// char3.balloon.offsety,-726
+
+// char3.balloon.offsetx,40
+// char3.balloon.offsety,-870
+
+
+// // sakura.balloon.offsety,-100
+// kero.balloon.offsety,-200
+// char2.balloon.offsety,-400
+// char3.balloon.offsety,-870
+
+
+
