@@ -7,8 +7,8 @@ craftmanurl,
 homeurl,
 
 
-title,genseki-test
-name,genseki-test
+title,genseki-test1
+name,genseki-test1
 
 sakura.name,genseki-test
 
