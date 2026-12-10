@@ -1,0 +1,7 @@
+charset,UTF-8
+name,lu
+type,ghost
+directory,genseki-test
+
+
+

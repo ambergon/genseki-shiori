@@ -1,0 +1,13 @@
+
+
+*.json
+*.nar
+
+
+/ghost/master/profile
+/ghost/master/var
+/shell/master/profile
+ghostlist.xml
+SAVEDATA.txt
+
+
